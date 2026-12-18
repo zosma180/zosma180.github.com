@@ -131,3 +131,9 @@ table td {
 table tbody tr:last-child td {
   border-bottom: none;
 }
+
+main.guide {
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 60px 20px;
+}

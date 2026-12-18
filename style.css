@@ -73,6 +73,16 @@ a, a:hover, a:visited {
   grid-template-columns: repeat(3, 1fr);
 }
 
+.block-title {
+  background-color: #111;
+  color: #FFF;
+  font-size: 26px;
+  font-weight: normal;
+  margin: 0;
+  padding: 40px 20px 20px;
+  text-align: center;
+}
+
 .slot {
   align-items: center;
   background-color: black;
@@ -138,12 +148,20 @@ a, a:hover, a:visited {
   margin: 0;
 }
 
+.slot-text h4 {
+  font-size: 19px;
+}
+
 .crypta {
   background-color: #009688;
 }
 
 .spacetime {
   background-color: #555;
+}
+
+.blackdamp {
+  background-color: #2b2118;
 }
 
 .space-hunters {
@@ -156,10 +174,6 @@ a, a:hover, a:visited {
 
 .jgloo {
   background-color: #b6c5d8;
-}
-
-.jackknife {
-  background-color: #ee3237;
 }
 
 .liquid {

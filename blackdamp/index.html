@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="referrer" content="no-referrer">
+
+  <title>Blackdamp - The Game</title>
+  <meta name="description" content="The indie audiogame Blackdamp, a survival horror.">
+  <meta name="keywords" content="blackdamp, audiogame, indie, game, survival, horror, accessible, blind">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="jumbotron">
+    <h1 class="logo">
+      Blackdamp
+    </h1>
+
+    <div class="actions">
+      <a class="action-btn"
+        href="https://github.com/zosma180/zosma180.github.com/releases/download/2026.12.18/blackdamp-1.0.0-installer.exe"
+        target="_blank">
+        Download v1.0 (18/12/2026)
+      </a>
+      <a class="action-btn" href="guide.html">
+        Complete walkthrough
+      </a>
+    </div>
+
+    <div class="donate-text">
+      Created by
+      <a href="../" title="Go to the homepage of the developer" target="_blank">
+        Luca
+      </a>
+    </div>
+
+    <main class="description">
+      <h2>About the game</h2>
+
+      <p>
+        A survival horror where you play a technician on the first day of a new job.
+        You arrive at an isolated mining town, but the streets are silent and nobody is there to welcome you.
+        Something terrible has happened, and the people who lived here are not the same anymore.
+      </p>
+
+      <p>
+        This is an audio game, so there are no visuals for you.
+        Spatial audio will guide you through every room: the steps under your feet, the objects around you
+        and whatever is moving in the dark. Headphones are strongly recommended.
+      </p>
+
+      <p>
+        Are you ready to go down?
+      </p>
+
+      <div class="trailer-header">
+        <h2>Trailer</h2>
+
+        <div>
+          <label for="trailer-language">Language</label>
+          <select id="trailer-language" aria-label="Trailer language">
+            <option value="en" lang="en">English</option>
+            <option value="it" lang="it">Italiano</option>
+            <option value="es" lang="es">Español</option>
+            <option value="pt" lang="pt">Português</option>
+          </select>
+        </div>
+      </div>
+
+      <audio id="trailer" class="trailer" controls preload="metadata" src="trailer-en.ogg" aria-label="Blackdamp trailer"></audio>
+
+      <h2>Game features</h2>
+
+      <ul>
+        <li>Story-driven experience</li>
+        <li>3D spatial audio</li>
+        <li>AI-generated voices, with screen reader subtitles for dialogues and recordings</li>
+        <li>Exploration and puzzles</li>
+        <li>Combat encounters</li>
+        <li>Weapons and equipment</li>
+        <li>Controller and keyboard support</li>
+        <li>Four languages: English, Italian, Spanish and Portuguese</li>
+      </ul>
+
+      <h2>How to start playing</h2>
+
+      <ol>
+        <li>Download the installer</li>
+        <li>Execute the downloaded file (if Windows SmartScreen warns you, choose "More info" and then "Run anyway")</li>
+        <li>Launch the game from the icon added to your desktop</li>
+      </ol>
+
+      <h2>Commands</h2>
+
+      <h3>Keyboard commands</h3>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Key</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Escape</td>
+            <td>Return to the main menu (press Enter to confirm)</td>
+          </tr>
+          <tr>
+            <td>Arrow Keys</td>
+            <td>Run around the map and move through the menus</td>
+          </tr>
+          <tr>
+            <td>Alt + Arrow Keys</td>
+            <td>Walk, making less noise and hearing what blocks your way</td>
+          </tr>
+          <tr>
+            <td>S or Enter</td>
+            <td>Interact with objects on the map and confirm</td>
+          </tr>
+          <tr>
+            <td>Shift + Arrow Keys</td>
+            <td>Aim and fire in the selected direction</td>
+          </tr>
+          <tr>
+            <td>D</td>
+            <td>Switch weapons</td>
+          </tr>
+          <tr>
+            <td>E</td>
+            <td>Reload your weapon</td>
+          </tr>
+          <tr>
+            <td>A</td>
+            <td>Open and close the backpack</td>
+          </tr>
+          <tr>
+            <td>W</td>
+            <td>Hear your current health status</td>
+          </tr>
+          <tr>
+            <td>Alt + W</td>
+            <td>Heal with the smallest item available</td>
+          </tr>
+          <tr>
+            <td>Alt + S</td>
+            <td>Hear your current position and the map size</td>
+          </tr>
+          <tr>
+            <td>Alt + A</td>
+            <td>Hear the current map name and how many objects are left</td>
+          </tr>
+          <tr>
+            <td>Alt + D</td>
+            <td>Compass: hear where the doors are</td>
+          </tr>
+          <tr>
+            <td>Alt</td>
+            <td>Silence the current smartwatch announcement</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Gamepad commands</h3>
+
+      <p>
+        Button names refer to the Xbox controller.
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Button</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Start</td>
+            <td>Return to the main menu (press A to confirm)</td>
+          </tr>
+          <tr>
+            <td>Left Stick or D-pad</td>
+            <td>Run around the map and move through the menus</td>
+          </tr>
+          <tr>
+            <td>LT + Left Stick or D-pad</td>
+            <td>Walk, making less noise and hearing what blocks your way</td>
+          </tr>
+          <tr>
+            <td>A</td>
+            <td>Interact with objects on the map and confirm</td>
+          </tr>
+          <tr>
+            <td>RT + Left Stick or D-pad</td>
+            <td>Aim and fire in the selected direction</td>
+          </tr>
+          <tr>
+            <td>B</td>
+            <td>Switch weapons; go back in the menus and close the backpack</td>
+          </tr>
+          <tr>
+            <td>RB</td>
+            <td>Reload your weapon</td>
+          </tr>
+          <tr>
+            <td>X</td>
+            <td>Open and close the backpack</td>
+          </tr>
+          <tr>
+            <td>Y</td>
+            <td>Hear your current health status</td>
+          </tr>
+          <tr>
+            <td>LT + Y</td>
+            <td>Heal with the smallest item available</td>
+          </tr>
+          <tr>
+            <td>LT + A</td>
+            <td>Hear your current position and the map size</td>
+          </tr>
+          <tr>
+            <td>LT + X</td>
+            <td>Hear the current map name and how many objects are left</td>
+          </tr>
+          <tr>
+            <td>LT + B</td>
+            <td>Compass: hear where the doors are</td>
+          </tr>
+          <tr>
+            <td>LT</td>
+            <td>Silence the current smartwatch announcement</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Complete walkthrough</h2>
+
+      <p>
+        If you have difficulty making progress in the game, a <a class="link" href="guide.html">complete game walkthrough</a> is available.
+      </p>
+
+      <h2>Contacts</h2>
+
+      <p>
+        If you would like to contact the creator, please send an email to
+        <a class="link" href="mailto:areaweb80@gmail.com">areaweb80@gmail.com</a>
+      </p>
+      <p>
+        Thank you!
+      </p>
+
+      <h2>Content Warning</h2>
+
+      <p>
+        This game contains adult themes, including violence, armed conflicts, and morally challenging situations.
+      </p>
+      <p>
+        It is intended for mature audiences (18+) only.
+      </p>
+      <p>
+        By downloading or playing, you acknowledge that you understand the content.
+      </p>
+
+      <h2>Copyright</h2>
+
+      <p>
+        © 2026 Luca. All rights reserved.
+      </p>
+    </main>
+
+  <script>
+    const select = document.getElementById('trailer-language');
+    const trailer = document.getElementById('trailer');
+
+    function setTrailer() {
+      trailer.pause();
+      trailer.src = `trailer-${select.value}.ogg`;
+    }
+
+    // Start with the language of the browser, if the trailer has it.
+    const language = navigator.language.slice(0, 2).toLowerCase();
+    if ([...select.options].some(option => option.value === language)) {
+      select.value = language;
+    }
+
+    setTrailer();
+    select.addEventListener('change', setTrailer);
+  </script>
+  </div>
+</body>
+
+</html>
