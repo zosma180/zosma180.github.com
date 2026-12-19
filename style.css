@@ -148,16 +148,13 @@ a, a:hover, a:visited {
   margin: 0;
 }
 
-.slot-text h4 {
+.slot-text .slot-subtitle {
+  font-weight: bold;
   font-size: 19px;
 }
 
 .crypta {
   background-color: #009688;
-}
-
-.spacetime {
-  background-color: #555;
 }
 
 .blackdamp {

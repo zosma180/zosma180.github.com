@@ -7,7 +7,7 @@
   <meta name="referrer" content="no-referrer">
 
   <title>SourceCode - The Git Client</title>
-  <meta name="description" content="SourceCode is a git client designed to provide a clean-view and confortable management of the repositories..">
+  <meta name="description" content="SourceCode is a git client designed to provide a clean-view and comfortable management of the repositories.">
   <meta name="keywords" content="source, code, git, client, versioning, tool, repository">
 
   <link rel="stylesheet" href="style.css">
@@ -29,7 +29,7 @@
     <div>
       <input type="checkbox" id="check" autocomplete="off">
       
-      <label for="check">
+      <label for="check" id="check-label">
       I read and understood the
       <a href="#disclaimer">disclaimer, design and limitations</a>.
     </label>
@@ -44,14 +44,21 @@
             anchor.setAttribute(to, anchor.getAttribute(from));
             anchor.removeAttribute(from);
           }
+
+          // Without href the link stays reachable and is announced as unavailable.
+          anchor.setAttribute('aria-disabled', String(!e.target.checked));
         });
       </script>
     </div>
 
     <div class="actions">
       <a
-      id="download"  
-      class="action-btn"
+        id="download"
+        class="action-btn"
+        role="link"
+        tabindex="0"
+        aria-disabled="true"
+        aria-describedby="check-label"
         data-href="https://github.com/zosma180/zosma180.github.com/releases/download/2026.10.25/source-code-23.zip"
         target="_blank"
       >
@@ -101,7 +108,7 @@
     <section class="description">
 
       <p>
-        SourceCode is a <strong>git client</strong> designed to provide a clean-view and confortable management of the repositories.
+        SourceCode is a <strong>git client</strong> designed to provide a clean-view and comfortable management of the repositories.
       </p>
 
       <p>
@@ -138,12 +145,12 @@
         </li>
 
         <li>
-          Large repository are not supported and the loading is blocked. (hundreds of regs)
-        </ul>li>
+          Large repositories are not supported and the loading is blocked. (hundreds of refs)
+        </li>
 
       </ul>
 
-      <h3>Disclaimer</h3>
+      <h2>Disclaimer</h2>
 
       <p>
         <small>

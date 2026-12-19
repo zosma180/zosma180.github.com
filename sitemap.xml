@@ -1,12 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.google.com/schemas/sitemap/0.84 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
     <url>
-        <loc>https://zosma180.github.io</loc>
-        <priority>1.00</priority>
+        <loc>https://zosma180.github.io/</loc>
     </url>
     <url>
-        <loc>https://zosma180.github.io/index.html</loc>
-        <priority>1.00</priority>
+        <loc>https://zosma180.github.io/blackdamp/</loc>
+    </url>
+    <url>
+        <loc>https://zosma180.github.io/blackdamp/guide.html</loc>
+    </url>
+    <url>
+        <loc>https://zosma180.github.io/space-hunters/</loc>
+    </url>
+    <url>
+        <loc>https://zosma180.github.io/space-hunters/guide.html</loc>
+    </url>
+    <url>
+        <loc>https://zosma180.github.io/elementum/</loc>
+    </url>
+    <url>
+        <loc>https://zosma180.github.io/memory-hunters/</loc>
+    </url>
+    <url>
+        <loc>https://zosma180.github.io/source-code/</loc>
+    </url>
+    <url>
+        <loc>https://zosma180.github.io/crypta/</loc>
+    </url>
+    <url>
+        <loc>https://zosma180.github.io/collapsar/</loc>
+    </url>
+    <url>
+        <loc>https://zosma180.github.io/liquid/</loc>
     </url>
 </urlset>
-

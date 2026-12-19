@@ -131,6 +131,10 @@ main {
   width: 450px;
 }
 
+.description h2 {
+  font-size: 1.17em;
+}
+
 .description ul {
   margin: 0;
   text-align: left;
