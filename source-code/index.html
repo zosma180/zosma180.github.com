@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="referrer" content="no-referrer">
+
+  <title>SourceCode - The Git Client</title>
+  <meta name="description" content="SourceCode is a git client designed to provide a clean-view and comfortable management of the repositories.">
+  <meta name="keywords" content="source, code, git, client, versioning, tool, repository">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="logo.png" />
+</head>
+
+<body>
+  <div class="jumbotron">
+    <div class="jumbotron-title">
+      <img
+        class="logo"
+        src="logo.png"
+        alt="SourceCode - Logo"
+      >
+
+      <h1>SourceCode</h1>
+    </div>
+    
+    <div>
+      <input type="checkbox" id="check" autocomplete="off">
+      
+      <label for="check" id="check-label">
+      I read and understood the
+      <a href="#disclaimer">disclaimer, design and limitations</a>.
+    </label>
+
+      <script>
+        document.getElementById('check').addEventListener('click', e => {
+          const anchor = document.getElementById('download');
+          const from = e.target.checked ? 'data-href' : 'href';
+          const to = e.target.checked ? 'href' : 'data-href';
+          
+          if (anchor.getAttribute(from)) {
+            anchor.setAttribute(to, anchor.getAttribute(from));
+            anchor.removeAttribute(from);
+          }
+
+          // Without href the link stays reachable and is announced as unavailable.
+          anchor.setAttribute('aria-disabled', String(!e.target.checked));
+        });
+      </script>
+    </div>
+
+    <div class="actions">
+      <a
+        id="download"
+        class="action-btn"
+        role="link"
+        tabindex="0"
+        aria-disabled="true"
+        aria-describedby="check-label"
+        data-href="https://github.com/zosma180/zosma180.github.com/releases/download/2026.10.25/source-code-23.zip"
+        target="_blank"
+      >
+        Download v2.3 (25/10/2026)
+    </a>
+      
+      <!--
+      <a
+        class="action-btn secondary"
+        title="Make a donation to support the developer"
+        href="https://www.paypal.com/donate/?business=4YKCL9U6VBATC&no_recurring=0&item_name=Passionate+software+developer+who+creates+free+applications+and+videogames.&currency_code=EUR"
+        target="_blank"
+      >
+        Make a donation
+        <span class="donate-icon" aria-hidden="true">&#x2665;</span>
+      </a>
+    -->
+    </div>
+
+    <div class="donate-text">
+      Created by
+      <a
+        href="../"
+        title="Go to the homepage of the developer"
+        target="_blank"
+      >
+        Luca
+      </a>.
+    </div>
+  </div>
+
+  <main>
+    <div class="gallery">
+      <img
+        class="gallery-image"
+        src="screen-1.jpg"
+        alt="Screen 1 of the application"
+      >
+      
+      <img
+        class="gallery-image"
+        src="screen-2.jpg"
+        alt="Screen 2 of the application"
+      >
+    </div>
+
+    <section class="description">
+
+      <p>
+        SourceCode is a <strong>git client</strong> designed to provide a clean-view and comfortable management of the repositories.
+      </p>
+
+      <p>
+        The main features are:
+      </p>
+
+      <ul>
+        <li>Organize multiple repositories</li>
+        <li>Clean history graph</li>
+        <li>Branches management</li>
+        <li>Tags management</li>
+        <li>Stashes management</li>
+        <li>Stage management</li>
+        <li>Merge, rebase and reset.</li>
+        <li>Remote SSH control</li>
+        <li>Accessible</li>
+      </ul>
+
+      <p>
+        <a name="disclaimer">
+          Design and limitations:
+        </a>
+      </p>
+
+      <ul>
+        <li>
+          Currently it's supported only a single "origin" remote which cover most of the use cases
+        </li>
+        <li>
+          SSH is the only supported authentication method
+        </li>
+        <li>
+          In order to reduce the usual operations, the app sync all the local operation with the remote repository. This type of design is not suited for offline operativity
+        </li>
+
+        <li>
+          Large repositories are not supported and the loading is blocked. (hundreds of refs)
+        </li>
+
+      </ul>
+
+      <h2>Disclaimer</h2>
+
+      <p>
+        <small>
+          The software is provided "As is", without warranty of any kind, Express or implied, including but not limited to the warranties Of merchantability, fitness for a particular purpose and Noninfringement. In no event shall the authors or copyright Holders be liable for any claim, damages or other liability, Whether in an action of contract, tort or otherwise, arising From, out of or in connection with the software or the use or Other dealings in the software.
+        </small>
+      </p>
+
+    </section>
+  </main>
+</body>
+
+</html>
