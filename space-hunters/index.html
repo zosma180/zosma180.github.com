@@ -31,11 +31,9 @@
 
     <div class="actions">
       <a class="action-btn"
-        data-href="https://github.com/zosma180/zosma180.github.com/releases/download/2026.12.29/space-hunters-20-installer.exe"
-        target="_blank"
-        role="link"
-        aria-disabled="true">
-        Coming soon
+        href="https://github.com/zosma180/zosma180.github.com/releases/download/latest/space-hunters-21-installer.exe"
+        target="_blank">
+        Download v2.1 (02/01/2027)
       </a>
       <a class="action-btn" href="guide.html">
         Complete walkthrough
@@ -77,6 +75,25 @@
         Are you ready for this challenge?
       </p>
 
+      <div class="trailer-header">
+        <h2>Trailer</h2>
+
+        <div>
+          <label for="trailer-language">Language</label>
+          <select id="trailer-language" aria-label="Trailer language">
+            <option value="en" lang="en">English</option>
+            <option value="it" lang="it">Italiano</option>
+            <option value="es" lang="es">Español</option>
+            <option value="fr" lang="fr">Français</option>
+            <option value="de" lang="de">Deutsch</option>
+            <option value="pt" lang="pt-PT">Português (Portugal)</option>
+            <option value="pt-br" lang="pt-BR">Português (Brasil)</option>
+          </select>
+        </div>
+      </div>
+
+      <audio id="trailer" class="trailer" controls preload="metadata" src="trailer-en.ogg" aria-label="Space Hunters trailer"></audio>
+
       <h2>Game features</h2>
 
       <ul>
@@ -86,7 +103,7 @@
         <li>Exploration and puzzles</li>
         <li>Combat encounters</li>
         <li>Weapons and equipment</li>
-        <li>Controller and keyboard support</li>
+        <li>Controller (with vibration) and keyboard support</li>
         <li>Seven languages: English, Italian, French, German, Spanish, European Portuguese and Brazilian Portuguese</li>
       </ul>
 
@@ -113,11 +130,11 @@
         <tbody>
           <tr>
             <td>Escape</td>
-            <td>Return to the main menu (press Enter to confirm)</td>
+            <td>Return to the main menu (press S or Enter to confirm); close the backpack, stop the current recording, leave the satellite antenna or go back in the menus</td>
           </tr>
           <tr>
             <td>Arrow Keys</td>
-            <td>Run around the map and move through the menus</td>
+            <td>Run around the map and move through the menus; adjust the satellite antenna</td>
           </tr>
           <tr>
             <td>Alt + Arrow Keys</td>
@@ -133,7 +150,7 @@
           </tr>
           <tr>
             <td>D</td>
-            <td>Switch ammunition; in the backpack, describe the selected element</td>
+            <td>Switch ammunition; in the backpack, describe the selected ammunition, consumable or threat</td>
           </tr>
           <tr>
             <td>E</td>
@@ -203,11 +220,11 @@
         <tbody>
           <tr>
             <td>Start</td>
-            <td>Return to the main menu (press A to confirm)</td>
+            <td>Close the backpack, stop the current recording, leave the satellite antenna or go back in the menus; otherwise, return to the main menu (A confirms, B cancels)</td>
           </tr>
           <tr>
             <td>Left Stick or D-pad</td>
-            <td>Run around the map and move through the menus</td>
+            <td>Run around the map and move through the menus; adjust the satellite antenna</td>
           </tr>
           <tr>
             <td>LT + Left Stick or D-pad</td>
@@ -223,7 +240,7 @@
           </tr>
           <tr>
             <td>B</td>
-            <td>Switch ammunition; in the backpack, describe the selected element; go back in the menus</td>
+            <td>Switch ammunition; in the backpack, describe the selected ammunition, consumable or threat; go back in the menus, stop the current recording, leave the satellite antenna or cancel the return to the main menu</td>
           </tr>
           <tr>
             <td>LB</td>
@@ -292,7 +309,7 @@
           <h2>Content Warning</h2>
 
           <p>
-            This game contains adult themes, including armed conflicts, and morally challenging situations.
+            This game contains adult themes, including violence, armed conflicts, and morally challenging situations.
           </p>
           <p>
             It is intended for mature audiences (18+) only.
@@ -307,6 +324,26 @@
             © 2025 Luca. All rights reserved.
           </p>
     </main>
+
+  <script>
+    const select = document.getElementById('trailer-language');
+    const trailer = document.getElementById('trailer');
+
+    function setTrailer() {
+      trailer.pause();
+      trailer.src = `trailer-${select.value}.ogg`;
+    }
+
+    // Start with the language of the browser, if the trailer has it: the full code first (pt-br), then the language alone.
+    const locale = navigator.language.toLowerCase();
+    const language = [locale, locale.slice(0, 2)].find(code => [...select.options].some(option => option.value === code));
+    if (language) {
+      select.value = language;
+    }
+
+    setTrailer();
+    select.addEventListener('change', setTrailer);
+  </script>
   </div>
 </body>
 
